@@ -1,0 +1,12 @@
+{
+  "name": "jokes-api",
+  "version": "1.0.0",
+  "description": "Dependency-free JSON jokes web API with multiple categories",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "MIT"
+}
